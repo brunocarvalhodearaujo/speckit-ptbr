@@ -1,0 +1,22 @@
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Editores / IDEs
+.idea/
+.vscode/
+*.iml
+*.swp
+*~
+
+# Logs e temporários
+*.log
+*.tmp
+*.bak
+cache/
+node_modules/
+
+# Ambiente local
+.env
+.env.*
+!.env.example
