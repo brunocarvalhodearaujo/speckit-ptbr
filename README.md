@@ -8,7 +8,7 @@ constituição em **português brasileiro**, mantendo códigos/identificadores e
 ```bash
 specify init meu-proj --integration copilot   # ou seu agente
 cd meu-proj
-specify preset add --dev /caminho/do/speckit-ptbr --priority 10
+specify preset add --from https://codeload.github.com/brunocarvalhodearaujo/speckit-ptbr/zip/refs/heads/main --priority 10
 specify preset list
 specify preset resolve spec-template
 ```
